@@ -1,0 +1,7 @@
+{
+  "price_tolerance_rate": 0.2,
+  "high_amount_threshold": 500000,
+  "date_formats": ["%Y-%m-%d", "%Y/%m/%d", "%Y/%m/%d %H:%M", "%Y-%m-%d %H:%M:%S"],
+  "period_start": null,
+  "period_end": null
+}
